@@ -1,9 +1,9 @@
 {
-  "last_run": "2026-12-07T09:36:30.756471",
-  "success_count": 0,
-  "total_count": 1,
+  "last_run": "2026-12-08T12:03:32.057936",
+  "success_count": 5,
+  "total_count": 6,
   "errors": [
-    "Failed: Anthropic & OpenAI should release their secret internal models"
+    "Anthropic & OpenAI should release their secret internal models"
   ],
-  "status": "failed"
+  "status": "partial"
 }
