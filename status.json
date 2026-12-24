@@ -1,9 +1,7 @@
 {
-  "last_run": "2026-12-23T07:15:11.129401",
-  "success_count": 3,
-  "total_count": 4,
-  "errors": [
-    "What Is the Origin of Life?"
-  ],
-  "status": "partial"
+  "last_run": "2026-12-24T07:35:13.621841",
+  "success_count": 2,
+  "total_count": 2,
+  "errors": [],
+  "status": "ok"
 }
